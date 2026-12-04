@@ -8,7 +8,7 @@
     }
   },
   "max_dates": {
-    "40437": "2026-12-16"
+    "40437": "2026-12-17"
   },
   "history": [],
   "pending": [],
@@ -66,5 +66,8 @@
     ]
   },
   "last_heartbeat": "2026-12-03T12:30:03",
-  "last_channel": "bark"
+  "last_channel": "bark",
+  "last_expand": {
+    "40437": "2026-12-04T02:42:01"
+  }
 }
