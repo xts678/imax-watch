@@ -2,13 +2,13 @@
   "version": 1,
   "alerts": {
     "40437": {
-      "level": "cinema",
+      "level": "imax",
       "title": "复仇者联盟5",
-      "first_seen": "2026-12-04T02:36:01"
+      "first_seen": "2026-12-04T02:38:03"
     }
   },
   "max_dates": {
-    "40437": "2026-12-15"
+    "40437": "2026-12-16"
   },
   "history": [],
   "pending": [],
