@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "alerts": {},
-  "max_dates": {},
+  "alerts": {
+    "40437": {
+      "level": "cinema",
+      "title": "复仇者联盟5",
+      "first_seen": "2026-12-04T02:36:01"
+    }
+  },
+  "max_dates": {
+    "40437": "2026-12-15"
+  },
   "history": [],
   "pending": [],
   "cinemas": {
